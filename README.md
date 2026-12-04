@@ -2,9 +2,9 @@
 
 **Electrical Engineer · Embedded Software Engineer · Hardware Developer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-5C7896?style=for-the-badge)](https://www.linkedin.com/in/nico-sesselmann)
-[![Oscaria Audio](https://img.shields.io/badge/OSCΛRIA_AUDIO-E8A430?style=for-the-badge)](https://www.oscaria-audio.com)
-![Amateur Radio](https://img.shields.io/badge/DB7SN-Class_A-5C7896?style=for-the-badge&labelColor=050607)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-050607?style=flat-square&logo=linkedin&logoColor=E8A430)](https://www.linkedin.com/in/nico-sesselmann)
+[![Oscaria Audio](https://img.shields.io/badge/Oscaria_Audio-050607?style=flat-square&logo=soundcloud&logoColor=E8A430)](https://www.oscaria-audio.com)
+![Amateur Radio](https://img.shields.io/badge/DB7SN%20%7C%20Class%20A-050607?style=flat-square&logo=antenna&logoColor=E8A430)
 
 I've been programming embedded systems since 11th grade. My first project was a little calculator with a 16×2 character LCD. Things have escalated a bit since then.
 
@@ -25,12 +25,12 @@ I've been programming embedded systems since 11th grade. My first project was a 
 ![C](https://img.shields.io/badge/C-050607?style=flat-square&logo=c&logoColor=E8A430)
 ![C++](https://img.shields.io/badge/C%2B%2B-050607?style=flat-square&logo=cplusplus&logoColor=E8A430)
 ![Python](https://img.shields.io/badge/Python-050607?style=flat-square&logo=python&logoColor=E8A430)
-![STM32](https://img.shields.io/badge/STM32-5C7896?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![FPGA](https://img.shields.io/badge/FPGA-5C7896?style=flat-square)
-![VHDL](https://img.shields.io/badge/VHDL-5C7896?style=flat-square)
+![STM32](https://img.shields.io/badge/STM32-050607?style=flat-square&logo=stmicroelectronics&logoColor=E8A430)
+![FPGA](https://img.shields.io/badge/FPGA-050607?style=flat-square&logo=amd&logoColor=E8A430)
+![VHDL](https://img.shields.io/badge/VHDL-050607?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-050607?style=flat-square&logo=linux&logoColor=E8A430)
-![KiCad](https://img.shields.io/badge/KiCad-5C7896?style=flat-square&logo=kicad&logoColor=white)
-![DSP](https://img.shields.io/badge/DSP-E8A430?style=flat-square)
+![KiCad](https://img.shields.io/badge/KiCad-050607?style=flat-square&logo=kicad&logoColor=E8A430)
+![DSP](https://img.shields.io/badge/DSP-050607?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-050607?style=flat-square&logo=git&logoColor=E8A430)
 
 | Area | Technologies & interests |
@@ -63,10 +63,10 @@ My independent project at the intersection of electronics, software, sound and d
 - Firmware and digital signal processing
 - Audio software and industrial design
 
-[![Modules](https://img.shields.io/badge/Modules-E8A430?style=for-the-badge)](https://www.oscaria-audio.com/modules/)
-[![KARON](https://img.shields.io/badge/KARON-5C7896?style=for-the-badge)](https://www.oscaria-audio.com/karon/)
-[![Taktwerk RTOS](https://img.shields.io/badge/Taktwerk_RTOS-5C7896?style=for-the-badge)](https://www.oscaria-audio.com/taktwerk-rtos/)
-[![Lab Notes](https://img.shields.io/badge/Lab_Notes-E8A430?style=for-the-badge)](https://www.oscaria-audio.com/lab_notes/)
+[![Modules](https://img.shields.io/badge/Modules-050607?style=flat-square)](https://www.oscaria-audio.com/modules/)
+[![KARON](https://img.shields.io/badge/KARON-050607?style=flat-square)](https://www.oscaria-audio.com/karon/)
+[![Taktwerk RTOS](https://img.shields.io/badge/Taktwerk_RTOS-050607?style=flat-square)](https://www.oscaria-audio.com/taktwerk-rtos/)
+[![Lab Notes](https://img.shields.io/badge/Lab_Notes-050607?style=flat-square)](https://www.oscaria-audio.com/lab_notes/)
 
 [www.oscaria-audio.com](https://www.oscaria-audio.com)
 
