@@ -18,8 +18,6 @@ I've been programming embedded systems since 11th grade. My first project was a 
 - FPGA development and hardware design
 - Semiconductor testing, measurement and verification
 
-Professional experience at Thermo Fisher Scientific, Canon Production Printing, ALTEN, Intel and Texas Instruments.
-
 ---
 
 ### Technical background
