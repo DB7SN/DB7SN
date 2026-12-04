@@ -52,7 +52,7 @@ I've been programming embedded systems since 11th grade. My first project was a 
 |---|---|
 | Software | C, C++, Assembly, Python, Bash, Embedded Linux, RTOS |
 | Embedded systems | ARM Cortex-M, STM32, TI MSP430, AVR ATmega, Microchip PIC, device drivers, interrupts, DMA |
-| Interfaces & debugging | SPI, I²C, I²S, UART, CAN, SWD, JTAG |
+| Interfaces & debugging | SPI, I²C, I²S, UART, CAN, DMX, SWD, JTAG |
 | Laboratory | Multimeters, oscilloscopes, logic analyzers, spectrum analyzers |
 | Digital hardware | FPGA, VHDL, Xilinx, Vivado |
 | Electronics | Analog, digital and mixed-signal circuit design |
