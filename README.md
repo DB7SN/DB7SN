@@ -1,29 +1,69 @@
-## Hi, I'm Nico.
+## Hey, I'm Nico.
 
-I'm an electrical engineer (M.Sc.) with over seven years of professional experience in embedded software development, FPGA design and hardware/software integration.
+**Electrical Engineer · Embedded Software Engineer · Hardware Developer**
 
-I enjoy working with both hardware and software, from designing circuits and PCBs to writing firmware and building applications. Outside of work, I'm into electronic music, Eurorack synthesizers and building my own audio hardware.
+I've been programming embedded systems since 11th grade. My first project was a little calculator with a 16×2 character LCD. Things have escalated a bit since then.
 
-### Things I'm interested in
+### Professional background
 
-- Embedded software and firmware development (C/C++)
-- Microcontrollers, ARM, STM32 and RTOS
-- FPGA development and VHDL
-- Embedded Linux and device drivers
-- Analog, digital and mixed-signal circuit design
-- Hardware development, schematic capture and PCB layout
-- Board bring-up, electronics prototyping and measurement
-- Audio engineering, DSP and sound synthesis
-- Eurorack synthesizers and DIY audio electronics
-- Software and systems architecture
-- Mathematical modelling, simulation and system theory
-- Test engineering and automation
-- AI-assisted software development
+- M.Sc. in Electrical Engineering
+- 7+ years of professional engineering experience
+- Embedded software development and hardware/software integration
+- FPGA development and hardware design
+- Semiconductor testing, measurement and verification
 
-### Currently working on
+### Technical background
 
-I'm working on several independent hardware and software projects involving audio technology, embedded systems, mathematical modelling and development tools.
+| Area | Technologies & interests |
+|---|---|
+| Software | C, C++, Python, Embedded Linux, RTOS, interested in RUST |
+| Embedded systems | ARM Cortex-M, STM32, device drivers, interrupts, DMA |
+| Digital hardware | FPGA, VHDL, Xilinx, Vivado |
+| Electronics | Analog, digital and mixed-signal circuit design |
+| Hardware development | Schematics, PCB layout, KiCad, prototyping, board bring-up |
+| Audio engineering | DSP, synthesis, audio electronics, Eurorack |
+| Test engineering | Automated testing, measurement, debugging and verification |
+| Systems engineering | Software architecture, system theory, mathematical modelling and simulation |
+| Development tools | git, svn, CI/CD, Jenkins, JIRA, DevOps, AI-assisted development |
 
-I also enjoy experimenting with new approaches to software development, particularly AI-assisted engineering and automated testing.
+### How I work
+
+- **Curiosity:** Understanding things from first principles.
+- **Systems thinking:** Looking beyond individual components.
+- **Creativity:** Connecting ideas across different disciplines.
+- **Experimentation:** Building, measuring, questioning and refining.
+- **Aesthetics:** Caring about design as much as functionality.
+- **Independence:** Exploring ideas and building my own tools.
+
+I enjoy combining engineering, creativity and aesthetics in both technical and artistic projects.
+
+### OSCΛRIA AUDIO
+
+[oscaria-audio.com](https://oscaria-audio.com)
+
+My independent project at the intersection of electronics, software, sound and design.
+
+- Eurorack synthesizer modules
+- Analog and digital audio electronics
+- Custom hardware and PCB development
+- Firmware and digital signal processing
+- Audio software and industrial design
+
+### Beyond engineering
+
+| | |
+|---|---|
+| Music | Electronic music production, DJing, modular synthesis |
+| Design | Graphic design, industrial design, visual aesthetics |
+| Games | Game design, worldbuilding, game development |
+| Science | Mathematics, physics, system theory |
+| DIY | Electronics, instruments and audio hardware |
+
+### Currently exploring
+
+- Audio software and DSP architectures
+- Mathematical modelling and system simulation
+- AI-assisted engineering, coding agents and development workflows
+- Experimental software and game development
 
 Most of my projects are private for now.
