@@ -22,26 +22,37 @@ I've been programming embedded systems since 11th grade. My first project was a 
 
 ### Technical background
 
+**Core languages**
+
 ![C](./assets/badges/c.svg)
 ![C++](./assets/badges/cpp.svg)
+![Assembly](./assets/badges/asm.svg)
+![VHDL](./assets/badges/vhdl.svg)
 ![Python](./assets/badges/python.svg)
-![Assembly](./assets/badges/asm.svg)  
+![Bash](./assets/badges/bash.svg)
+
+**Embedded & hardware**
+
+![ARM](./assets/badges/arm.svg)
 ![STM32](./assets/badges/stm32.svg)
 ![MSP430](./assets/badges/msp430.svg)
 ![ATmega](./assets/badges/atmega.svg)
 ![PIC](./assets/badges/pic.svg)
 ![FPGA](./assets/badges/fpga.svg)
-![VHDL](./assets/badges/vhdl.svg)  
-![Linux](./assets/badges/linux.svg)
 ![KiCad](./assets/badges/kicad.svg)
-![DSP](./assets/badges/dsp.svg)
-![Git](./assets/badges/git.svg)
+
+**Personal projects & experimentation**
+
+![Rust](./assets/badges/rust.svg)
+![C#](./assets/badges/csharp.svg)
+![LaTeX](./assets/badges/latex.svg)
+![Local AI](./assets/badges/local-ai.svg)
 
 | Area | Technologies & interests |
 |---|---|
-| Software | C, C++, Assembly, Python, Embedded Linux, RTOS; interested in Rust |
-| Embedded systems | ARM Cortex-M, STM32, TI MSP430, AVR ATmega, Microchip PIC, device drivers |
-| Interfaces & debugging | SPI, I²C, I²S, UART, CAN, DMX, SWD, JTAG |
+| Software | C, C++, Assembly, Python, Bash, Embedded Linux, RTOS |
+| Embedded systems | ARM Cortex-M, STM32, TI MSP430, AVR ATmega, Microchip PIC, device drivers, interrupts, DMA |
+| Interfaces & debugging | SPI, I²C, I²S, UART, CAN, SWD, JTAG |
 | Laboratory | Multimeters, oscilloscopes, logic analyzers, spectrum analyzers |
 | Digital hardware | FPGA, VHDL, Xilinx, Vivado |
 | Electronics | Analog, digital and mixed-signal circuit design |
@@ -50,6 +61,7 @@ I've been programming embedded systems since 11th grade. My first project was a 
 | Test engineering | Automated testing, measurement, debugging and verification |
 | Systems engineering | Software architecture, system theory, mathematical modelling and simulation |
 | Development tools | Git, SVN, CI/CD, Jenkins, Jira, DevOps, AI-assisted development |
+| Personal projects & experimentation | Rust, C#, LaTeX, local AI |
 
 ---
 

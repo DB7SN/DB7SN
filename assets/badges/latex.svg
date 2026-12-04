@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="28" viewBox="0 0 85 28" role="img" aria-label="LaTeX">
+  <title>LaTeX</title>
+  <rect x="0.5" y="0.5" width="84" height="27" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(7 5) scale(0.75)" color="#86A5C3" fill="none" stroke="#86A5C3" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v18H4z"/><path d="M7 7h3m-1.5 0v9m4-8 2 3-2 3m5-6 2 3-2 3"/></g>
+  <text x="32" y="18.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">LaTeX</text>
+</svg>
