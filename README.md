@@ -53,13 +53,14 @@ My independent project at the intersection of electronics, software, sound and d
 
 ### Beyond engineering
 
-| | |
+| Area | Interests |
 |---|---|
 | Music | Electronic music production, DJing, modular synthesis |
 | Design | Graphic design, industrial design, visual aesthetics |
 | Games | Game design, worldbuilding, game development |
 | Science | Mathematics, physics, system theory |
 | DIY | Electronics, instruments and audio hardware |
+| Travel & culture | Couchsurfing, cultural exchange, meeting people from around the world |
 
 ### Currently exploring
 
