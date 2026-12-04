@@ -16,24 +16,26 @@ I've been programming embedded systems since 11th grade. My first project was a 
 
 | Area | Technologies & interests |
 |---|---|
-| Software | C, C++, Python, Embedded Linux, RTOS, interested in RUST |
+| Software | C, C++, Python, Embedded Linux, RTOS, interested in Rust |
 | Embedded systems | ARM Cortex-M, STM32, device drivers, interrupts, DMA |
+| Interfaces & debugging | SPI, I²C, I²S, UART, CAN, SWD, JTAG |
+| Laboratory | Multimeter, oscilloscopes, logic analyzers, spectrum analyzers |
 | Digital hardware | FPGA, VHDL, Xilinx, Vivado |
 | Electronics | Analog, digital and mixed-signal circuit design |
 | Hardware development | Schematics, PCB layout, KiCad, prototyping, board bring-up |
 | Audio engineering | DSP, synthesis, audio electronics, Eurorack |
 | Test engineering | Automated testing, measurement, debugging and verification |
 | Systems engineering | Software architecture, system theory, mathematical modelling and simulation |
-| Development tools | git, svn, CI/CD, Jenkins, JIRA, DevOps, AI-assisted development |
+| Development tools | Git, SVN, CI/CD, Jenkins, Jira, DevOps, AI-assisted development |
 
 ### How I work
 
-- **Curiosity:** Understanding things from first principles.
-- **Systems thinking:** Looking beyond individual components.
-- **Creativity:** Connecting ideas across different disciplines.
-- **Experimentation:** Building, measuring, questioning and refining.
-- **Aesthetics:** Caring about design as much as functionality.
-- **Independence:** Exploring ideas and building my own tools.
+- I like understanding things from first principles.
+- I tend to think in systems rather than individual components.
+- I enjoy combining ideas from engineering, mathematics, music and design.
+- I prefer experimenting, building and measuring over making assumptions.
+- I care about aesthetics, usability and technical quality.
+- If a tool doesn't exist, I like building my own.
 
 I enjoy combining engineering, creativity and aesthetics in both technical and artistic projects.
 
