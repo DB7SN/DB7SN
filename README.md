@@ -2,10 +2,6 @@
 
 **Electrical Engineer · Embedded Software Engineer · Hardware Developer**
 
-[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/nico-sesselmann)
-[![Oscaria Audio](./assets/badges/oscaria.svg)](https://www.oscaria-audio.com)
-![DB7SN · Class A](./assets/badges/radio.svg)
-
 I've been programming embedded systems since 11th grade. My first project was a little calculator with a 16×2 character LCD. Things have escalated a bit since then.
 
 <img src="./assets/waves.svg" alt="Reference sine wave and modulated audio signal" width="100%">
