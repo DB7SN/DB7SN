@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="28" viewBox="0 0 71 28" role="img" aria-label="DSP">
+  <title>DSP</title>
+  <rect x="0.5" y="0.5" width="70" height="27" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(7 5.0) scale(0.750000)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><path d="M2 12h3l3-7 4 14 4-14 3 7h3"/><path d="M4 3v18m16-18v18" opacity=".35"/></g>
+  <text x="32" y="18.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">DSP</text>
+</svg>

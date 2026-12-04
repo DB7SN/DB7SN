@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="32" viewBox="0 0 96 32" role="img" aria-label="KARON">
+  <title>KARON</title>
+  <rect x="0.5" y="0.5" width="95" height="31" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(9 6.0) scale(0.833333)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5zM8 12l3 3 5-6"/></g>
+  <text x="36" y="20.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">KARON</text>
+</svg>

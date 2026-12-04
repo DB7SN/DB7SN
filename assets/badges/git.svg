@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="28" viewBox="0 0 63 28" role="img" aria-label="Git">
+  <title>Git</title>
+  <rect x="0.5" y="0.5" width="62" height="27" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(7 5.0) scale(0.750000)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><path d="m12 2 10 10-10 10L2 12z"/><path d="M9 8v8m0-7 6 5"/><circle cx="9" cy="7" r="1.2" fill="currentColor"/><circle cx="9" cy="17" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></g>
+  <text x="32" y="18.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">Git</text>
+</svg>

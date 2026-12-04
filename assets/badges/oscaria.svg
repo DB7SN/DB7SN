@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="32" viewBox="0 0 144 32" role="img" aria-label="Oscaria Audio">
+  <title>Oscaria Audio</title>
+  <rect x="0.5" y="0.5" width="143" height="31" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(9 6.0) scale(0.833333)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><path d="M2 12h3l3-7 4 14 4-14 3 7h3"/></g>
+  <text x="36" y="20.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">Oscaria Audio</text>
+</svg>

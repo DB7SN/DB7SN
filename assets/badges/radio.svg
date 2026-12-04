@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="32" viewBox="0 0 160 32" role="img" aria-label="DB7SN | Class A">
+  <title>DB7SN | Class A</title>
+  <rect x="0.5" y="0.5" width="159" height="31" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(9 6.0) scale(0.833333)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><path d="M12 12v9m-4 0h8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14M8 8a6 6 0 0 0 0 8m8-8a6 6 0 0 1 0 8"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/></g>
+  <text x="36" y="20.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">DB7SN | Class A</text>
+</svg>

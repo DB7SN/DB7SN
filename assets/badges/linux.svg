@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="28" viewBox="0 0 80 28" role="img" aria-label="Linux">
+  <title>Linux</title>
+  <rect x="0.5" y="0.5" width="79" height="27" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(7 5.0) scale(0.750000)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><path d="M9 7c0-6 6-6 6 0l1 5 3 6-4 2h-6l-4-2 3-6zM10 10l2 1 2-1M8 19l-4 2m12-2 4 2"/><circle cx="10.5" cy="6" r=".6" fill="currentColor"/><circle cx="13.5" cy="6" r=".6" fill="currentColor"/></g>
+  <text x="32" y="18.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">Linux</text>
+</svg>

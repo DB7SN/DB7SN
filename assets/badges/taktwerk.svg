@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32" role="img" aria-label="Taktwerk RTOS">
+  <title>Taktwerk RTOS</title>
+  <rect x="0.5" y="0.5" width="149" height="31" rx="4" fill="#30363D" stroke="#454D56"/>
+  <g transform="translate(9 6.0) scale(0.833333)" color="#E8A430" fill="none" stroke="#E8A430" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif"><circle cx="12" cy="13" r="8"/><path d="M9 2h6m-3 3V2m6 5 2-2m-8 4v5l3 2"/></g>
+  <text x="36" y="20.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#E9E9EA">Taktwerk RTOS</text>
+</svg>

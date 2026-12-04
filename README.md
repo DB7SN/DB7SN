@@ -2,9 +2,9 @@
 
 **Electrical Engineer · Embedded Software Engineer · Hardware Developer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-050607?style=flat-square&logo=linkedin&logoColor=E8A430)](https://www.linkedin.com/in/nico-sesselmann)
-[![Oscaria Audio](https://img.shields.io/badge/Oscaria_Audio-050607?style=flat-square&logo=soundcloud&logoColor=E8A430)](https://www.oscaria-audio.com)
-![Amateur Radio](https://img.shields.io/badge/DB7SN%20%7C%20Class%20A-050607?style=flat-square&logo=antenna&logoColor=E8A430)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/nico-sesselmann)
+[![Oscaria Audio](./assets/badges/oscaria.svg)](https://www.oscaria-audio.com)
+![DB7SN · Class A](./assets/badges/radio.svg)
 
 I've been programming embedded systems since 11th grade. My first project was a little calculator with a 16×2 character LCD. Things have escalated a bit since then.
 
@@ -22,21 +22,25 @@ I've been programming embedded systems since 11th grade. My first project was a 
 
 ### Technical background
 
-![C](https://img.shields.io/badge/C-050607?style=flat-square&logo=c&logoColor=E8A430)
-![C++](https://img.shields.io/badge/C%2B%2B-050607?style=flat-square&logo=cplusplus&logoColor=E8A430)
-![Python](https://img.shields.io/badge/Python-050607?style=flat-square&logo=python&logoColor=E8A430)
-![STM32](https://img.shields.io/badge/STM32-050607?style=flat-square&logo=stmicroelectronics&logoColor=E8A430)
-![FPGA](https://img.shields.io/badge/FPGA-050607?style=flat-square&logo=amd&logoColor=E8A430)
-![VHDL](https://img.shields.io/badge/VHDL-050607?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-050607?style=flat-square&logo=linux&logoColor=E8A430)
-![KiCad](https://img.shields.io/badge/KiCad-050607?style=flat-square&logo=kicad&logoColor=E8A430)
-![DSP](https://img.shields.io/badge/DSP-050607?style=flat-square)
-![Git](https://img.shields.io/badge/Git-050607?style=flat-square&logo=git&logoColor=E8A430)
+![C](./assets/badges/c.svg)
+![C++](./assets/badges/cpp.svg)
+![Python](./assets/badges/python.svg)
+![Assembly](./assets/badges/asm.svg)  
+![STM32](./assets/badges/stm32.svg)
+![MSP430](./assets/badges/msp430.svg)
+![ATmega](./assets/badges/atmega.svg)
+![PIC](./assets/badges/pic.svg)
+![FPGA](./assets/badges/fpga.svg)
+![VHDL](./assets/badges/vhdl.svg)  
+![Linux](./assets/badges/linux.svg)
+![KiCad](./assets/badges/kicad.svg)
+![DSP](./assets/badges/dsp.svg)
+![Git](./assets/badges/git.svg)
 
 | Area | Technologies & interests |
 |---|---|
-| Software | C, C++, Python, Embedded Linux, RTOS, interested in Rust |
-| Embedded systems | ARM Cortex-M, STM32, microcontrollers, device drivers, interrupts, DMA |
+| Software | C, C++, Assembly, Python, Embedded Linux, RTOS; interested in Rust |
+| Embedded systems | ARM Cortex-M, STM32, TI MSP430, AVR ATmega, Microchip PIC, device drivers, interrupts, DMA |
 | Interfaces & debugging | SPI, I²C, I²S, UART, CAN, SWD, JTAG |
 | Laboratory | Multimeters, oscilloscopes, logic analyzers, spectrum analyzers |
 | Digital hardware | FPGA, VHDL, Xilinx, Vivado |
@@ -63,10 +67,10 @@ My independent project at the intersection of electronics, software, sound and d
 - Firmware and digital signal processing
 - Audio software and industrial design
 
-[![Modules](https://img.shields.io/badge/Modules-050607?style=flat-square)](https://www.oscaria-audio.com/modules/)
-[![KARON](https://img.shields.io/badge/KARON-050607?style=flat-square)](https://www.oscaria-audio.com/karon/)
-[![Taktwerk RTOS](https://img.shields.io/badge/Taktwerk_RTOS-050607?style=flat-square)](https://www.oscaria-audio.com/taktwerk-rtos/)
-[![Lab Notes](https://img.shields.io/badge/Lab_Notes-050607?style=flat-square)](https://www.oscaria-audio.com/lab_notes/)
+[![Modules](./assets/badges/modules.svg)](https://www.oscaria-audio.com/modules/)
+[![KARON](./assets/badges/karon.svg)](https://www.oscaria-audio.com/karon/)
+[![Taktwerk RTOS](./assets/badges/taktwerk.svg)](https://www.oscaria-audio.com/taktwerk-rtos/)
+[![Lab Notes](./assets/badges/notes.svg)](https://www.oscaria-audio.com/lab_notes/)
 
 [www.oscaria-audio.com](https://www.oscaria-audio.com)
 
