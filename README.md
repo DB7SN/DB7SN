@@ -103,7 +103,7 @@ My focus is on modular architectures, reusable software components, hardware-ind
 
 Most source repositories are currently private.
 
-#### KARON — Audio-Based Firmware Update System
+#### KARON - Audio-Based Firmware Update System
 
 *Embedded Systems · Communication Theory · Applied Mathematics · Software Architecture*
 
@@ -118,7 +118,26 @@ Most source repositories are currently private.
 
 **Technologies:** C, Python, ARM Cortex-M, STM32, DSP, Fixed-Point Arithmetic, Coding Theory, CMake, Renode
 
-**Status:** v0.1.0 pre-release — hardware-tested development candidate, ongoing communication research and product integration.
+**Status:** v0.1.0 pre-release - hardware-tested development candidate, ongoing communication research and product integration.
+
+---
+
+#### Cross-Project Engineering Infrastructure
+
+*Software Engineering · Developer Tooling · Quality Assurance · AI-Assisted Development*
+
+- Development of a shared engineering infrastructure for embedded systems, hardware products, audio software and reusable software libraries.
+- Standardised software architecture, coding conventions, interface contracts, real-time requirements, architecture decision records and release processes.
+- Automated verification pipelines integrating unit tests, mathematical reference models, static analysis, sanitizers, regression testing and cross-platform builds.
+- Dependency-aware test selection, reproducible verification environments and fingerprint-based reuse of valid test results.
+- Custom Python tooling for project configuration, repository management, compliance checks, technical documentation and development automation.
+- Structured AI-assisted engineering workflows with shared agent configurations, specialised review agents, automated safeguards and human-controlled engineering decisions.
+- Local development dashboard providing repository status, GitHub integration, project activity, verification results and storage management.
+- Separation of engineering infrastructure from product and library repositories, ensuring independent builds, portability and publication-ready source code.
+
+**Technologies:** Python, Git, GitHub, CI/CD, CMake, Clang-Tidy, Sanitizers, Claude Code, Windows, macOS
+
+**Status:** Operational engineering infrastructure used across multiple active projects - continuous development and cross-project integration.
 
 ---
 
@@ -133,7 +152,7 @@ Most source repositories are currently private.
 
 **Technologies:** C, ARM Cortex-M, STM32, ADC, DMA, I²C, DSP, KiCad, CMake
 
-**Status:** Hardware prototype and functional firmware — engineering review and second-generation development.
+**Status:** Hardware prototype and functional firmware - engineering review and second-generation development.
 
 ---
 
@@ -148,7 +167,7 @@ Most source repositories are currently private.
 
 **Technologies:** C, STM32G, ARM Cortex-M, Real-Time Scheduling, Timers, KiCad, Mathematical Modelling
 
-**Status:** Software implementation under test — schematic design completed, hardware development and verification ongoing.
+**Status:** Software implementation under test - schematic design completed, hardware development and verification ongoing.
 
 ---
 
@@ -163,7 +182,7 @@ Most source repositories are currently private.
 
 **Technologies:** C++20, JUCE, VST3, FFT, DSP, CMake, Python, Windows, macOS
 
-**Status:** Functional VST3 and standalone application — active development and DSP architecture refinement.
+**Status:** Functional VST3 and standalone application - active development and DSP architecture refinement.
 
 ---
 
@@ -178,7 +197,7 @@ Most source repositories are currently private.
 
 **Technologies:** C, Rust, ARM Assembly, Cortex-M0/M4, STM32, RTOS, QEMU, GitHub Actions
 
-**Status:** Existing C kernel — experimental Rust implementation and operating system architecture research in progress.
+**Status:** Existing C kernel - experimental Rust implementation and operating system architecture research in progress.
 
 ---
 
