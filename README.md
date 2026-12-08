@@ -75,11 +75,6 @@ My independent project at the intersection of electronics, software, sound and d
 - Firmware and digital signal processing
 - Audio software and industrial design
 
-[![Modules](./assets/badges/modules.svg)](https://www.oscaria-audio.com/modules/)
-[![KARON](./assets/badges/karon.svg)](https://www.oscaria-audio.com/karon/)
-[![Taktwerk RTOS](./assets/badges/taktwerk.svg)](https://www.oscaria-audio.com/taktwerk-rtos/)
-[![Lab Notes](./assets/badges/notes.svg)](https://www.oscaria-audio.com/lab_notes/)
-
 [www.oscaria-audio.com](https://www.oscaria-audio.com)
 
 ---
