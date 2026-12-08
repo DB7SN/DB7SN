@@ -95,6 +95,93 @@ My independent project at the intersection of electronics, software, sound and d
 
 ---
 
+### Selected Engineering Projects
+
+A selection of my independent engineering and research projects at the intersection of embedded systems, electronics, software architecture, digital signal processing and applied mathematics.
+
+My focus is on modular architectures, reusable software components, hardware-independent implementations, mathematical modelling and systematic verification.
+
+Most source repositories are currently private.
+
+#### KARON — Audio-Based Firmware Update System
+
+*Embedded Systems · Communication Theory · Applied Mathematics · Software Architecture*
+
+- Portable bare-metal A/B bootloader for microcontrollers, enabling firmware updates over standard analog audio connections without additional communication hardware.
+- Development of KIM (KARON Invariant Modulation), a communication architecture derived from research into spectral modulation, signal-space geometry, amplitude and phase invariants, differential signalling and channel coding.
+- Real-time fixed-point signal processing, adaptive clock recovery, software-based resampling, layered error detection and Reed-Solomon forward error correction.
+- Transmission at 12 kbit/s on an ARM Cortex-M0, reducing full firmware update time from approximately 84 minutes to 95 seconds compared to the original 4-FSK implementation.
+- Transactional firmware management with A/B slots, trial boots, automatic rollback, recovery mechanisms and power-loss-aware state management.
+- Modular, hardware-independent architecture designed for portability across microcontrollers, reusable communication components and integration into multiple embedded products.
+- Python-based tooling for audio encoding, firmware packaging, independent decoding, mathematical simulation and automated verification.
+- Extensive mathematical derivations, reproducible experiments, technical research papers, host-based regression tests, Renode simulation and physical hardware testing.
+
+**Technologies:** C, Python, ARM Cortex-M, STM32, DSP, Fixed-Point Arithmetic, Coding Theory, CMake, Renode
+
+**Status:** v0.1.0 pre-release — hardware-tested development candidate, ongoing communication research and product integration.
+
+---
+
+#### Real-Time Audio Analysis Module
+
+*Mixed-Signal Hardware · Embedded DSP · Real-Time Software*
+
+- Custom Eurorack instrument for low-frequency phase analysis, stereo compatibility and signal cancellation measurement.
+- Analog and mixed-signal circuit design, custom PCB development and modular bare-metal STM32F0 firmware.
+- Dual-channel signal acquisition at 48 kHz, DMA-based data processing, fixed-point IIR filtering, mid/side analysis, correlation measurement and real-time OLED visualisation.
+- Second-generation architecture planned around an STM32G-series microcontroller, TFT graphics, reusable DSP components and KARON firmware updates.
+
+**Technologies:** C, ARM Cortex-M, STM32, ADC, DMA, I²C, DSP, KiCad, CMake
+
+**Status:** Hardware prototype and functional firmware — engineering review and second-generation development.
+
+---
+
+#### Programmable Clock and Groove Generator
+
+*Real-Time Systems · Algorithm Development · Embedded Hardware*
+
+- Standalone Eurorack instrument for rhythmic synchronisation, groove generation and precise trigger sequencing.
+- Deterministic event scheduling, internal and external clock synchronisation, phase-aligned transitions, swing, humanisation and probabilistic rhythmic algorithms.
+- Mathematical modelling, interactive simulation and modular software architecture with hardware-independent timing and rhythm algorithms.
+- Custom STM32G-series hardware, electronic schematics and planned integration of KARON for audio-based firmware updates.
+
+**Technologies:** C, STM32G, ARM Cortex-M, Real-Time Scheduling, Timers, KiCad, Mathematical Modelling
+
+**Status:** Software implementation under test — schematic design completed, hardware development and verification ongoing.
+
+---
+
+#### Experimental Software Synthesizer
+
+*Modern C++ · Digital Signal Processing · Audio Software Architecture*
+
+- Monophonic drone synthesizer combining wavetable synthesis, modal resonators, physical modelling and generative modulation.
+- Custom DSP algorithms including FFT-based spectral processing, feedback delay networks, Karplus-Strong synthesis, spectral freezing and nonlinear audio effects.
+- Framework-independent C++20 audio engine, reusable DSP library and separation of signal processing, application logic and JUCE integration.
+- Allocation-free audio processing, numerical stability analysis, deterministic regression testing, sanitizers and cross-platform verification, with future embedded portability in mind.
+
+**Technologies:** C++20, JUCE, VST3, FFT, DSP, CMake, Python, Windows, macOS
+
+**Status:** Functional VST3 and standalone application — active development and DSP architecture refinement.
+
+---
+
+#### Embedded Real-Time Operating System for Audio
+
+*Operating Systems · Embedded Rust · Computer Architecture*
+
+- Lightweight preemptive RTOS designed for deterministic, low-latency embedded audio applications.
+- Priority-based scheduling with 32 priority levels, O(1) task selection, round-robin execution, priority inheritance, software timers, event flags and message queues.
+- Original C implementation for ARM Cortex-M4, including low-level context switching, interrupt-safe task coordination and resource-conscious kernel design.
+- Currently exploring embedded Rust through a separate `no_std` kernel implementation, ARM assembly integration, hardware abstraction, modular kernel profiles and automated cross-compilation.
+
+**Technologies:** C, Rust, ARM Assembly, Cortex-M0/M4, STM32, RTOS, QEMU, GitHub Actions
+
+**Status:** Existing C kernel — experimental Rust implementation and operating system architecture research in progress.
+
+---
+
 ### Beyond engineering
 
 | Area | Interests |
