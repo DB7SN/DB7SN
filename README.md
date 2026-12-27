@@ -93,14 +93,13 @@ Independent audio development inspired by deep, hypnotic and rhythmically driven
 | [**OscariaDSP**](https://www.oscaria-audio.com/oscariadsp/) | Portable C/C++ DSP library for embedded and desktop systems | v0.2.0 development and qualification; integrated into hardware and software projects |
 | [**Schwarzfeld**](https://www.oscaria-audio.com/#schwarzfeld) | Drone synthesizer, wavetable synthesis, resonators, spectral processing and evolving textures | Functional VST3 and standalone prototype; sound design and architecture evolving |
 | [**Schimmer**](https://www.oscaria-audio.com/#shimmer) | Pitch-shifted feedback reverb, modulation and spatial processing | VST3, standalone and offline renderer; cross-platform development |
+| **Virtual analog modelling** | Circuit-level modelling, numerical integration, nonlinear solvers, stability and aliasing | Ongoing research within OscariaDSP |
 
-#### Engineering infrastructure & research
+#### Engineering infrastructure
 
 | Project | Focus |
 |---|---|
 | **Oscaria Infrastructure** | Reproducible toolchains, architecture and interface standards, automated verification, technical documentation and release processes |
-| **Oscaria Control Center & Workspace** | Cross-project status, development dashboards, repository management and desktop tooling |
-| **Virtual analog modelling** | Circuit-level modelling, numerical integration, nonlinear solvers, stability and aliasing research |
 
 Most source repositories are private. These are independent engineering projects and research prototypes, not a list of commercially released products.
 
