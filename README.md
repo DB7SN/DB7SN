@@ -59,8 +59,6 @@ I've been programming embedded systems since 11th grade. My first project was a 
 
 ---
 
-### Oscaria Audio
-
 <a href="https://www.oscaria-audio.com/">
   <img src="https://www.oscaria-audio.com/logo/wordmark-audio-on-dark.svg" alt="Oscaria Audio" width="180">
 </a>
