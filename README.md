@@ -101,12 +101,12 @@ Most source repositories are private. These are independent engineering projects
 
 ### How I work
 
-- **From first principles:** understand the mathematics and physical behaviour before choosing an implementation.
-- **From prototype to system:** combine electronics, firmware, algorithms, software architecture and design.
-- **Measure and verify:** use reference models, simulations, automated tests and real hardware.
-- **Build for reuse:** portable components, explicit interfaces and predictable real-time behaviour.
-- **Use AI as an engineering tool:** retain responsibility for architecture, technical decisions, verification and acceptance.
-- **Make it usable:** care about sound, interaction, aesthetics and technical quality.
+- I like understanding things from first principles.
+- I tend to think in systems rather than individual components.
+- I enjoy combining ideas from engineering, mathematics, music and design.
+- I prefer experimenting, building and measuring over making assumptions.
+- I care about aesthetics, usability and technical quality.
+- If a tool doesn't exist, I like building my own.
 
 ---
 
