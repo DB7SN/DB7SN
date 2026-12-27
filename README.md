@@ -59,19 +59,13 @@ I've been programming embedded systems since 11th grade. My first project was a 
 
 ---
 
-### OSCΛRIA AUDIO
+### Oscaria Audio
 
 <a href="https://www.oscaria-audio.com/">
   <img src="https://www.oscaria-audio.com/logo/wordmark-audio-on-dark.svg" alt="Oscaria Audio" width="180">
 </a>
 
-**Engineering sound.**
-
-*Depth. Weight. Movement. Immersion.*
-
-Independent audio development inspired by deep, hypnotic and rhythmically driven electronic music. I design instruments, electronics and software, from mathematical models and algorithms to working hardware and software prototypes.
-
-[**www.oscaria-audio.com**](https://www.oscaria-audio.com/)
+My independent engineering project focused on embedded audio systems, electronics, digital signal processing and music software.
 
 ### Selected engineering projects
 
